@@ -1,0 +1,144 @@
+  body,
+  h1,
+  h2,
+  p {
+    margin: 0;
+  }
+
+  .main-div {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    /*x axcis la center ku kondu vaaeathukku */
+    /*direction set pannurathuku*/
+    flex-direction: column;
+    /*centerku kondu varathuku*/
+    align-items: center;
+    padding-bottom: 50px;
+  }
+
+  #logo {
+    font-size: 55px;
+    color: blue;
+    padding: 10px 0px;
+  }
+
+  .signup-form {
+    background-color: white;
+    width: 430px;
+    border-radius: 5px;
+  }
+
+  .form-heading {
+    /*text ah center la kondu vaarathukku*/
+    text-align: center;
+    padding: 10px;
+    /*line ondu vaarathuku border kudukkanum, bottom la mattum kodu enda*/
+    border-bottom: 1px solid gray;
+
+  }
+
+  h2 {
+    padding-bottom: 5px;
+  }
+
+  .input-fields {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  input,
+  select {
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: 3px;
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 15px;
+  }
+
+  .half-width {
+    width: 48%;
+    display: flex;
+  }
+
+  .full-width {
+    display: flex;
+    width: 100%;
+  }
+
+  label {
+    font-size: 12px;
+    color: #606770;
+    padding-bottom: 10px;
+  }
+
+  .dob-div {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .quat-width {
+    width: 31%;
+    display: flex;
+  }
+
+  /* oru vishayatha align pannuratrhuku flex use pannuvam  */
+  .radio-btn {
+    border: 1px solid gray;
+    border-radius: 5px ;
+    width : 100%;
+    padding : 12px ;
+    display: flex;
+    align-items: center ;
+    justify-content: space-between;
+
+  }
+
+.radio-label {
+  padding-bottom: 0;
+  font-size: 15px;
+}
+
+.radio-input {
+  margin: 0;
+   width: auto;  /* width ah mattum remove pannura keyword inherit */
+}
+
+small {
+  padding-top: 10px;
+  font-size: 12px;
+  color: #777;
+}
+
+a {
+  text-decoration: none;
+}
+
+.button-div  {
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+
+}
+
+.signup-btn {
+  border: 0;
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  padding: 8px 55px;
+  font-size: 18px;
+  font-weight: 500;
+
+}
+
+.account-div {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
